@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "price": 25,
+    "description": "Premium cotton crew neck t-shirt, perfect for everyday wear",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80",
+    "category": "Men's Clothing",
+    "isNew": true
+  },
+  {
+    "id": 2,
+    "name": "Denim Jacket",
+    "price": 89,
+    "description": "Vintage-style denim jacket with distressed details",
+    "image": "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?w=400&q=80",
+    "category": "Men's Clothing",
+    "originalPrice": 120
+  },
+  {
+    "id": 3,
+    "name": "Slim Fit Jeans",
+    "price": 65,
+    "description": "Dark wash slim fit jeans with stretch comfort",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80",
+    "category": "Men's Clothing"
+  },
+  {
+    "id": 4,
+    "name": "Leather Boots",
+    "price": 145,
+    "description": "Genuine leather ankle boots with rugged sole",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&q=80",
+    "category": "Footwear"
+  },
+  {
+    "id": 5,
+    "name": "Floral Summer Dress",
+    "price": 78,
+    "description": "Light and airy floral print midi dress",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&q=80",
+    "category": "Women's Clothing",
+    "isNew": true
+  },
+  {
+    "id": 6,
+    "name": "Designer Handbag",
+    "price": 299,
+    "description": "Luxury leather handbag with gold hardware",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80",
+    "category": "Accessories",
+    "originalPrice": 350
+  },
+  {
+    "id": 7,
+    "name": "Wool Sweater",
+    "price": 95,
+    "description": "Cozy merino wool crew neck sweater",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80",
+    "category": "Women's Clothing"
+  },
+  {
+    "id": 8,
+    "name": "Running Sneakers",
+    "price": 110,
+    "description": "Lightweight athletic sneakers with cushioning",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+    "category": "Footwear"
+  },
+  {
+    "id": 9,
+    "name": "Silk Scarf",
+    "price": 45,
+    "description": "Luxurious silk scarf with artistic print",
+    "image": "https://images.unsplash.com/photo-1601762603332-db5e4b90cc5d?w=400&q=80",
+    "category": "Accessories",
+    "isNew": true
+  },
+  {
+    "id": 10,
+    "name": "Casual Blazer",
+    "price": 125,
+    "description": "Tailored blazer in soft wool blend",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+    "category": "Men's Clothing"
+  },
+  {
+    "id": 11,
+    "name": "Maxi Skirt",
+    "price": 55,
+    "description": "Flowy maxi skirt in breathable cotton",
+    "image": "https://images.unsplash.com/photo-1583496661160-fb5886a6aaaa?w=400&q=80",
+    "category": "Women's Clothing"
+  },
+  {
+    "id": 12,
+    "name": "Leather Belt",
+    "price": 35,
+    "description": "Genuine leather belt with classic buckle",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80",
+    "category": "Accessories"
+  },
+  {
+    "id": 13,
+    "name": "Athletic Shorts",
+    "price": 28,
+    "description": "Moisture-wicking athletic shorts for workouts",
+    "image": "https://images.unsplash.com/photo-1506629905607-0b5ab9a9e21a?w=400&q=80",
+    "category": "Activewear"
+  },
+  {
+    "id": 14,
+    "name": "Evening Gown",
+    "price": 189,
+    "description": "Elegant sequin evening gown for special occasions",
+    "image": "https://images.unsplash.com/photo-1566479179815-9baec55e55e8?w=400&q=80",
+    "category": "Women's Clothing",
+    "originalPrice": 250
+  },
+  {
+    "id": 15,
+    "name": "Baseball Cap",
+    "price": 22,
+    "description": "Classic cotton baseball cap with adjustable strap",
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&q=80",
+    "category": "Accessories",
+    "isNew": true
+  },
+  {
+    "id": 16,
+    "name": "Hooded Sweatshirt",
+    "price": 52,
+    "description": "Comfortable cotton blend hooded sweatshirt",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&q=80",
+    "category": "Men's Clothing"
+  },
+  {
+    "id": 17,
+    "name": "Yoga Leggings",
+    "price": 42,
+    "description": "High-waisted yoga leggings with compression fit",
+    "image": "https://images.unsplash.com/photo-1506629905607-0b5ab9a9e21a?w=400&q=80",
+    "category": "Activewear"
+  },
+  {
+    "id": 18,
+    "name": "Cocktail Dress",
+    "price": 98,
+    "description": "Little black dress perfect for cocktails and dinners",
+    "image": "https://images.unsplash.com/photo-1566479179815-9baec55e55e8?w=400&q=80",
+    "category": "Women's Clothing"
+  },
+  {
+    "id": 19,
+    "name": "Canvas Sneakers",
+    "price": 75,
+    "description": "Retro-style canvas sneakers with rubber sole",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&q=80",
+    "category": "Footwear"
+  },
+  {
+    "id": 20,
+    "name": "Wool Coat",
+    "price": 245,
+    "description": "Classic wool overcoat with button closure",
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&q=80",
+    "category": "Outerwear",
+    "originalPrice": 320
+  }
+]
